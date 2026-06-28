@@ -361,5 +361,4 @@ HierLegalBERT/
 ---
 ---
 
-*HiLegalBERT — IIT Kharagpur · Industrial and Systems Engineering*
-*arXiv preprint · OpenNyaya corpus · MIT License*
+*HierLegalBERT — IIT Kharagpur · Industrial and Systems Engineering*
