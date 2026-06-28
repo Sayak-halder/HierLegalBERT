@@ -359,20 +359,6 @@ HierLegalBERT/
 - OpenNyaya (2024) — Indian Supreme Court Judgments 1950–2023, Kaggle / AWS Open Data
 
 ---
-
-## Citation
-
-```bibtex
-@misc{hierlegalbert2025,
-  author    = {Sayak, [Your Name]},
-  title     = {HiLegalBERT: Hierarchical Legal BERT for Indian
-               Supreme Court Judgment Analysis},
-  year      = {2025},
-  publisher = {arXiv},
-  note      = {cs.CL}
-}
-```
-
 ---
 
 *HiLegalBERT — IIT Kharagpur · Industrial and Systems Engineering*
